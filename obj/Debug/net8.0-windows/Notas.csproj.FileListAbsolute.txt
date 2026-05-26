@@ -1,0 +1,34 @@
+D:\2 SEM\U5\Notas\bin\Debug\net8.0-windows\Notas.exe
+D:\2 SEM\U5\Notas\bin\Debug\net8.0-windows\Notas.deps.json
+D:\2 SEM\U5\Notas\bin\Debug\net8.0-windows\Notas.runtimeconfig.json
+D:\2 SEM\U5\Notas\bin\Debug\net8.0-windows\Notas.dll
+D:\2 SEM\U5\Notas\bin\Debug\net8.0-windows\Notas.pdb
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.Form1.resources
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.csproj.GenerateResource.cache
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.GeneratedMSBuildEditorConfig.editorconfig
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.AssemblyInfoInputs.cache
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.AssemblyInfo.cs
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.csproj.CoreCompileInputs.cache
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.dll
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\refint\Notas.dll
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.pdb
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.genruntimeconfig.cache
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\ref\Notas.dll
+D:\2 SEM\U5\Notas\obj\Debug\net8.0-windows\Notas.Properties.Resources.resources
+C:\Users\Jareg\Downloads\Notas\bin\Debug\net8.0-windows\Notas.exe
+C:\Users\Jareg\Downloads\Notas\bin\Debug\net8.0-windows\Notas.deps.json
+C:\Users\Jareg\Downloads\Notas\bin\Debug\net8.0-windows\Notas.runtimeconfig.json
+C:\Users\Jareg\Downloads\Notas\bin\Debug\net8.0-windows\Notas.dll
+C:\Users\Jareg\Downloads\Notas\bin\Debug\net8.0-windows\Notas.pdb
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.Form1.resources
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.Properties.Resources.resources
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.csproj.GenerateResource.cache
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.AssemblyInfoInputs.cache
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.AssemblyInfo.cs
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.csproj.CoreCompileInputs.cache
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.dll
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\refint\Notas.dll
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.pdb
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\Notas.genruntimeconfig.cache
+C:\Users\Jareg\Downloads\Notas\obj\Debug\net8.0-windows\ref\Notas.dll
